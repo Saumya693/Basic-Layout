@@ -1,0 +1,190 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.nav {
+  padding: 10px;
+  background-color: rgba(0, 0, 139, 0.908);
+}
+
+.margin-right-5px {
+  margin-right: 5px;
+}
+
+.nav1 li a {
+  color: #f0f8ff;
+  text-decoration: none;
+  /* font-weight: bold; */
+}
+
+.nav1 li a:hover {
+  color: #ffb703;
+}
+
+.nav1 {
+  display: inline;
+  display: flex;
+  list-style: none;
+  margin: 0px;
+
+  gap: 15px;
+}
+
+.icon {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  padding-left: 950px;
+  gap: 15px;
+}
+
+.main {
+  background-color: #f1faee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.box li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.box {
+  list-style: none;
+  border-bottom: none;
+  display: flex;
+  gap: 30px;
+}
+
+.main {
+  background-color: white;
+}
+
+.btn {
+  gap: 20px;
+  align-items: center;
+  list-style: none;
+  display: flex;
+}
+
+.grid {
+  display: flex;
+}
+
+.h6 {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  height: 30%;
+  transition: transform 0.3s ease;
+  gap: 40px;
+}
+
+.main2 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  border-radius: 20px;
+  margin-right: 60px;
+}
+
+.main2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+
+  text-align: center;
+  border: solid 1px;
+}
+
+.card-img {
+  width: 50%;
+  height: 150px;
+  padding-top: 20px;
+}
+
+.container {
+  padding: 20px;
+}
+
+button {
+  margin-top: 10px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin-bottom: 0;
+  margin-left: 100px;
+}
+
+footer ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+footer h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+footer li {
+  margin-bottom: 10px;
+}
+
+footer input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  width: 200px;
+  border-collapse: collapse;
+}
+
+footer button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  border-collapse: collapse;
+}
+
+footer button:hover {
+  background-color: #0056b3;
+}
+
+footer button:hover {
+  background-color: pink;
+}
+
+.end {
+  float: right;
+  margin-left: 800px;
+  opacity: 0.6;
+}
